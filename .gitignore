@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Entornos y compilaciones
+.venv/
+venv/
+build/
+dist/
+
+# Binario local de FFmpeg (se instala/provee aparte; excede el límite de GitHub)
+ffmpeg.exe
+
+# Configuración local de editores
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+customtkinter
+yt-dlp
+requests
+beautifulsoup4
+Pillow
+imageio-ffmpeg
